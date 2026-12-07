@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Profil {{ username }}</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="card">
+      <span class="badge">Login Berhasil ✨</span>
+      <h1>Halo, {{ username }}!</h1>
+      <p class="subtitle">Selamat datang kembali di halaman profilmu.</p>
+
+      <div class="info-box">
+        <div><strong>Username:</strong> {{ username }}</div>
+        <div><strong>Waktu Login:</strong> {{ login_time }}</div>
+      </div>
+
+      <a class="back-link" href="{{ url_for('login') }}"
+        >← Kembali ke halaman login</a
+      >
+    </div>
+  </body>
+</html>

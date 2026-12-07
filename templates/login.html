@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="card">
+      <span class="badge">Welcome Back ✿</span>
+      <h2>Form Login</h2>
+      <p class="subtitle">Masuk dulu yuk untuk lanjut ke halaman profil.</p>
+
+      {% if error %}
+      <div class="error-box">{{ error }}</div>
+      {% endif %}
+
+      <form action="{{ url_for('login') }}" method="POST">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Masukkan username kamu..."
+        />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Masukkan password..."
+        />
+
+        <button type="submit">Masuk ♡</button>
+      </form>
+    </div>
+  </body>
+</html>
